@@ -12,6 +12,8 @@ A four-page Power BI dashboard that helps HR leaders understand **who is leaving
 
 ### 1. Executive HR Overview
 A high-level snapshot of the workforce.
+<img width="1337" height="737" alt="1_Executive HR Overview" src="https://github.com/user-attachments/assets/05acdce2-81fa-4695-b6a2-7ebdd41590a3" />
+
 
 - **KPI cards:** Total Headcount, Active Employees, Attrited Employees, Attrition Rate, Avg Performance Rating
 - **Headcount by Department** (clustered bar: total vs. active)
@@ -21,6 +23,8 @@ A high-level snapshot of the workforce.
 
 ### 2. Attrition & Retention Analysis
 Digs into the drivers behind employee exits.
+<img width="1333" height="752" alt="2_Attrition   Retention Analysis" src="https://github.com/user-attachments/assets/9c0d23cd-8e54-4c3f-b966-78b6a78c0a0f" />
+
 
 - **KPI cards:** Total Attrited, Attrition Rate, Overtime Attrition Rate, Avg Tenure of Attrited
 - **Top Exit Reasons** (bar)
@@ -32,6 +36,8 @@ Digs into the drivers behind employee exits.
 
 ### 3. Attendance & Punctuality (2025)
 Tracks attendance behavior and overtime load.
+<img width="1337" height="743" alt="3_Attendance   Punctuality (2025)" src="https://github.com/user-attachments/assets/3246590f-916b-4797-8c90-37c03fb30d8c" />
+
 
 - **KPI cards:** Total Attendance Logs, Late Arrival Rate, WFH Share %, Avg Hours Worked, Total Overtime Hours
 - **Attendance Status Breakdown** (bar)
@@ -42,6 +48,8 @@ Tracks attendance behavior and overtime load.
 
 ### 4. Compensation, Performance & Career Growth
 Links pay and growth to performance and retention.
+<img width="1332" height="745" alt="4_Compensation, Performance   Career Growth" src="https://github.com/user-attachments/assets/051bcc5b-d3e4-4481-af4d-18963aa8605e" />
+
 
 - **KPI cards:** Base Salary, Annual Bonus, Increment %, Promotions Count, Avg Performance Rating
 - **Compensation & Increment by Department** (clustered bar)
